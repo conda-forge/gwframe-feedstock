@@ -1,5 +1,5 @@
 context:
-  version: "0.8.4"
+  version: "0.9.0"
 
 package:
   name: gwframe
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/g/gwframe/gwframe-${{ version }}.tar.gz
-  sha256: 2ad8b57692f7a294cf687b1d853adcc073a26dda7ac1311a7473e14eee8c706e
+  sha256: c588bf213b5f761974e4eff95c8d0c6a46b6a8e4e79d25028f73d20eb59e99bc
 
 build:
   skip:
